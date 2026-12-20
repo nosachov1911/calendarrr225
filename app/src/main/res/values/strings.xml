@@ -1,3 +1,4 @@
+<!-- Этап 6. Текстовые ресурсы приложения. -->
 <resources>
     <string name="app_name">Мой календарь задач</string>
     <string name="month_previous">Предыдущий месяц</string>
