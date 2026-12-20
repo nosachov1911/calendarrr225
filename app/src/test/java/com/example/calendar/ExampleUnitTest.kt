@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 7. Модульные тесты приложения.
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
