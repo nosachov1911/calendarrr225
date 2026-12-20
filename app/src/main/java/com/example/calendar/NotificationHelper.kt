@@ -1,5 +1,6 @@
 // Этап 5. Реализация системы создания и отображения уведомлений.
 package com.example.calendar
+// Этап 5: Создание и отображение уведомлений.
 
 import android.Manifest
 import android.app.NotificationChannel
