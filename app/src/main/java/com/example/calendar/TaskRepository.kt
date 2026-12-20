@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 2: Репозиторий для работы с задачами.
 
 import kotlinx.coroutines.flow.Flow
 
