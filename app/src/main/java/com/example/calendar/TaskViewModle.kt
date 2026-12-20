@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3. Управление состоянием и данными задач.
+// Этап 3. Реализовано управление состоянием задач.
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
