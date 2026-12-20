@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 5: Планирование напоминаний о задачах.
+// Этап 5. Настройка времени срабатывания напоминаний.
 
 import android.app.AlarmManager
 import android.app.PendingIntent
