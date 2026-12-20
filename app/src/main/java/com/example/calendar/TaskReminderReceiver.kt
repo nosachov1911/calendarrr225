@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 5: Получение событий напоминаний.
 
 import android.content.BroadcastReceiver
 import android.content.Context
