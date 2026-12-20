@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 3: Адаптер списка задач.
 
 import android.view.LayoutInflater
 import android.view.View
