@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3: ViewModel для управления задачами.
+// Этап 3. Управление состоянием и данными задач.
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
