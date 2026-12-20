@@ -1,4 +1,5 @@
-﻿<resources>
+<!-- Этап 6. Цветовая палитра интерфейса приложения. -->
+<resources>
     <color name="primary">#3659C9</color>
     <color name="primary_dark">#2745A8</color>
     <color name="primary_container">#DCE3FF</color>
