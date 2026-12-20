@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 1: Инициализация Android-приложения.
+// Этап 1. Начальная настройка и запуск приложения.
 
 import android.app.Application
 
