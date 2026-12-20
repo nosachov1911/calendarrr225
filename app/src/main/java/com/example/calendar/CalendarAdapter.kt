@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3. Отображение и обработка календарных дней.
+// Этап 3. Реализовано отображение дней календаря.
 
 import android.view.LayoutInflater
 import android.view.View
