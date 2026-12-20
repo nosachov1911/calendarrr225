@@ -1,3 +1,4 @@
+<!-- Этап 6. Стили оформления элементов интерфейса. -->
 <resources>
     <style name="CalendarWeekday">
         <item name="android:layout_width">0dp</item>
