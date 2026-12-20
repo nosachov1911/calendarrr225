@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 3: Фабрика создания ViewModel.
 
 import android.app.Application
 import androidx.lifecycle.ViewModel
