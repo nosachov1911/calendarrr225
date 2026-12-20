@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 4: Просмотр подробной информации о задаче.
 
 import android.content.Intent
 import android.os.Bundle
