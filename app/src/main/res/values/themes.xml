@@ -1,3 +1,4 @@
+<!-- Этап 6. Основная тема оформления приложения. -->
 <resources>
     <style name="Theme.TaskCalendar" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
