@@ -1,3 +1,4 @@
+<!-- Этап 6. Тема оформления приложения для тёмного режима. -->
 <resources>
     <style name="Theme.TaskCalendar" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">#B8C6FF</item>
