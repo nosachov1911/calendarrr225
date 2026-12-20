@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3. Отображение списка задач пользователя.
+// Этап 3. Разработано отображение списка задач.
 
 import android.view.LayoutInflater
 import android.view.View
