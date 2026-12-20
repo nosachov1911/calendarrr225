@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3. Главный экран и отображение календаря.
+// Этап 3. Разработан главный экран календаря.
 
 import android.Manifest
 import android.content.Intent
