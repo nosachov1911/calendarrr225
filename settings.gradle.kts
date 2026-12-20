@@ -1,3 +1,4 @@
+// Этап 1. Настройка структуры модулей проекта.
 pluginManagement {
     repositories {
         google()
