@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 6. Сохранение пользовательских настроек оформления.
+// Этап 6. Реализовано сохранение настроек оформления.
 
 import android.content.Context
 import androidx.appcompat.app.AppCompatDelegate
