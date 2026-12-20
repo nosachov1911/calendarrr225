@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 2. Создание и настройка базы данных приложения.
+// Этап 2. Создана и настроена база данных приложения.
 
 import android.content.Context
 import androidx.room.Database
