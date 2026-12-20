@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 6: Экран настроек приложения.
+// Этап 6. Настройки приложения.
 
 import android.os.Bundle
 import android.widget.RadioGroup
