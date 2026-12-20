@@ -1,7 +1,13 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Calendar1" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+<resources>
+    <style name="Theme.TaskCalendar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#B8C6FF</item>
+        <item name="colorOnPrimary">#172B72</item>
+        <item name="colorPrimaryContainer">#283F91</item>
+        <item name="colorOnPrimaryContainer">#E0E5FF</item>
+        <item name="colorSecondary">#BBC6E8</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
     </style>
 </resources>
