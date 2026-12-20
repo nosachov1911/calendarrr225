@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 5. Обработка событий срабатывания напоминаний.
+// Этап 5. Реализована обработка напоминаний.
 
 import android.content.BroadcastReceiver
 import android.content.Context
