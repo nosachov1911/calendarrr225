@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 6: Сохранение пользовательских настроек темы.
 
 import android.content.Context
 import androidx.appcompat.app.AppCompatDelegate
