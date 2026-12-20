@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 3. Создание модели представления задач.
+// Этап 3. Настроено создание модели представления задач.
 
 import android.app.Application
 import androidx.lifecycle.ViewModel
