@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 6. Настройка внешнего вида системных панелей.
+// Этап 6. Настроено оформление системных панелей.
 
 import android.app.Activity
 import android.graphics.Color
