@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 2. Управление хранением данных задач.
+// Этап 2. Разработано управление хранением данных задач.
 
 import kotlinx.coroutines.flow.Flow
 
