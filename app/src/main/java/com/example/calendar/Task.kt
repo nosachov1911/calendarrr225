@@ -1,4 +1,5 @@
 package com.example.calendar
+// Этап 2: Модель данных задачи.
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
