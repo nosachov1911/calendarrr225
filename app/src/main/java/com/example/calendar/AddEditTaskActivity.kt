@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 4. Создание и редактирование задач.
+// Этап 4. Реализовано создание и редактирование задач.
 
 import android.app.DatePickerDialog
 import android.app.TimePickerDialog
