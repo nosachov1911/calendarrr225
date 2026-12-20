@@ -1,5 +1,5 @@
 package com.example.calendar
-// Этап 2: Методы доступа к базе данных.
+// Этап 2. Методы получения и изменения данных.
 
 import androidx.room.Dao
 import androidx.room.Delete
